@@ -1,0 +1,49 @@
+{
+  "openevalz_version": 1,
+  "eval": {
+    "id": "mlrc_bench",
+    "slug": "mlrc-bench",
+    "title": "MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?",
+    "group": "Coding",
+    "tags": [
+      "Agent"
+    ],
+    "source": "core"
+  },
+  "upstream": {
+    "repo": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "path": "src/inspect_evals/mlrc_bench",
+    "inspect_ai": "0.3.260",
+    "eval_version": "1-C",
+    "dependency": ""
+  },
+  "execution": {
+    "class": "sandbox-local",
+    "cost_class": "high",
+    "sandbox": [
+      "solver"
+    ],
+    "requires_internet": false,
+    "fast": false,
+    "supports_k8s": false,
+    "environment": ""
+  },
+  "tasks": [
+    {
+      "name": "mlrc_bench",
+      "samples": 7
+    }
+  ],
+  "total_samples": 7,
+  "external_assets": [
+    {
+      "type": "direct_url",
+      "source": "https://github.com/yunx-z/MLRC-Bench/archive/{SHA}.zip",
+      "state": "pinned"
+    }
+  ],
+  "scaffolds": [
+    "baseline"
+  ],
+  "generated": "2026-08-25"
+}
